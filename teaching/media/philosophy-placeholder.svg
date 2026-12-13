@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#e9ecef"/>
+  <rect x="8" y="8" width="1184" height="584" fill="none" stroke="#adb5bd" stroke-width="4" stroke-dasharray="20 12"/>
+  <text x="600" y="290" font-family="Source Sans 3, Helvetica, Arial, sans-serif" font-size="44" fill="#6c757d" text-anchor="middle">Image placeholder</text>
+  <text x="600" y="345" font-family="Source Sans 3, Helvetica, Arial, sans-serif" font-size="28" fill="#868e96" text-anchor="middle">replace teaching/media/philosophy-placeholder.svg</text>
+</svg>
